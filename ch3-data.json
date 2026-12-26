@@ -361,6 +361,24 @@
   ],
   "apps": [
     {
+      "id": "app-2",
+      "title": "Set Closure Exploration",
+      "url": "https://204setclosureexploration.netlify.app/",
+      "description": "Section 3.1 · M3.04. Test a set under an operation. Can you find a single result outside the set? Explain why one counterexample settles the question.",
+      "relatedFaqs": [
+        "faq-13"
+      ]
+    },
+    {
+      "id": "app-3",
+      "title": "Cartesian Product Visualizer",
+      "url": "https://cartesianproducts.netlify.app/",
+      "description": "Section 3.2.1 · M3.02. Pair three shirts with four pairs of pants. How does each ordered pair correspond to a cell in a 3 × 4 array?",
+      "relatedFaqs": [
+        "faq-3"
+      ]
+    },
+    {
       "id": "app-1",
       "title": "Rules of Exponents Explorer",
       "url": "https://rulesofexponents.netlify.app/",
